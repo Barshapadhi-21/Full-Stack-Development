@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lalbagh Flower Show</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://media.istockphoto.com/id/874103164/photo/heart-of-roses.jpg?s=612x612&w=0&k=20&c=yi2dBv3Q3GFJ4kBzMgyOiJLymCesNngWnDwtiESG9xE=" rel="stylesheet">
+    <link href="https://api.floraindia.com/upload/tipoK8MweD1737097610632.webp" rel="stylesheet">
+
+    <style>
+        :root {
+            --lalbagh-green: #2e7d32;
+            --lalbagh-leaf: #66bb6a;
+            --lalbagh-flower: #f06292;
+            --lalbagh-dark: #1b5e20;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4fff6;
+        }
+
+        /* Background glows */
+        .lalbagh-glow {
+            position: absolute;
+            filter: blur(70px);
+            opacity: .25;
+            border-radius: 999px;
+        }
+
+        .lalbagh-glow-1 {
+            width: 420px;
+            height: 420px;
+            left: -140px;
+            top: 140px;
+            background: var(--lalbagh-leaf);
+            animation: float1 10s ease-in-out infinite;
+        }
+
+        .lalbagh-glow-2 {
+            width: 520px;
+            height: 520px;
+            right: -180px;
+            bottom: -40px;
+            background: var(--lalbagh-flower);
+            animation: float2 12s ease-in-out infinite;
+        }
+
+        @keyframes float1 {
+            50% {
+                transform: translate(60px, -30px);
+            }
+        }
+
+        @keyframes float2 {
+            50% {
+                transform: translate(-70px, 40px);
+            }
+        }
+
+        /* Navbar */
+        .lalbagh-navbar {
+            background: linear-gradient(90deg, var(--lalbagh-green), var(--lalbagh-dark));
+        }
+
+        .lalbagh-navbar .nav-link {
+            color: #fff !important;
+            font-weight: 600;
+            border-radius: 999px;
+        }
+
+        .lalbagh-navbar .nav-link.active {
+            background: var(--lalbagh-flower);
+            color: #fff !important;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, rgba(46, 125, 50, .95), rgba(27, 94, 32, .85));
+            color: #fff;
+            border-radius: 1.25rem;
+            box-shadow: 0 18px 55px rgba(0, 0, 0, .18);
+        }
+
+        /* Carousel */
+        .carousel-inner img {
+            height: 360px;
+            object-fit: cover;
+        }
+
+        /* Cards */
+        .flower-card {
+            border-radius: 1.25rem;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .flower-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, .18);
+        }
+
+        .flower-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Footer */
+        .lalbagh-footer {
+            background: linear-gradient(135deg, var(--lalbagh-dark), var(--lalbagh-green));
+            color: #fff;
+            border-radius: 1.25rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark lalbagh-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                🌸 Lalbagh Flower Show
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#topNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="topNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#flowers">Flowers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4" id="home">
+
+        <!-- Background glow -->
+        <div class="position-fixed w-100 h-100" style="z-index:-1;">
+            <div class="lalbagh-glow lalbagh-glow-1"></div>
+            <div class="lalbagh-glow lalbagh-glow-2"></div>
+        </div>
+
+        <!-- HERO -->
+        <section class="hero p-4 mb-4" id="about">
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div id="flowerCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded-4">
+                            <div class="carousel-item active">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTzRX-XjSRUauQu8Yqwg88du9FDft49GJbw&s"
+                                    alt="Lalbagh Glass House">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.indianexpress.com/2023/08/blr-flower-show.jpg?w=1200"
+                                    alt="Lalbagh Garden">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.hindustantimes.com/img/2024/08/09/1600x900/IMG_1350_1723186714692_1723186720626.jpg" alt="Flower Show">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#flowerCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#flowerCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <h2>Lalbagh Flower Show</h2>
+                    <p>
+                        Lalbagh Botanical Garden in Bengaluru hosts the famous Lalbagh Flower Show twice a year, attracting
+                        nature lovers and photography enthusiasts from across the country. The show features beautiful floral
+                        arrangements, exotic plants, and seasonal blooms.
+                    </p>
+                    <p>
+                        Visitors can enjoy the iconic Glass House illuminated with thousands of flowers, explore themed gardens,
+                        and attend workshops on gardening and flower care. It's a celebration of color, creativity, and nature.
+                    </p>
+                    <p>
+                        The Flower Show is a perfect outing for families, photographers, and horticulture enthusiasts, offering
+                        a mix of tradition, culture, and botanical wonders.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLOWERS -->
+        <section id="flowers" class="mb-4">
+            <h3 class="fw-bold mb-3">Flower Sections</h3>
+            <div class="row g-3">
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://img.freepik.com/free-photo/close-up-view-valentine-s-day-concept-with-roses_23-2148752598.jpg?semt=ais_hybrid&w=740&q=80" alt="Roses">
+                        <div class="card-body">
+                            <h5>Roses</h5>
+                            <p>Colorful roses of all varieties, beautifully arranged and displayed.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://images.stockcake.com/public/e/e/0/ee0c66b8-2fbd-4184-93e7-38bae395dc4e_large/sunset-tulip-field-stockcake.jpg" alt="Tulips">
+                        <div class="card-body">
+                            <h5>Tulips</h5>
+                            <p>Bright tulips imported for seasonal displays, creating a colorful carpet.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://t4.ftcdn.net/jpg/13/82/61/63/360_F_1382616370_7ao2fYTGsYpxKAtT8gxrZPX4xPIxNKzf.jpg" alt="Orchids">
+                        <div class="card-body">
+                            <h5>Orchids</h5>
+                            <p>Exotic orchids in delicate colors, showcasing rare species from around the world.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://marketplace.canva.com/kBUZo/MAF3B8kBUZo/1/tl/canva-sunflowers-blooming-at-sunrise-MAF3B8kBUZo.jpg" alt="Sunflowers">
+                        <div class="card-body">
+                            <h5>Sunflowers</h5>
+                            <p>Tall and vibrant sunflowers that bring a burst of sunshine to the garden.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/309c8422-7ea6-4a23-ac5c-20b5b551c6de.__CR0,62,1280,792_PT0_SX970_V1___.jpg" alt="Lavender">
+                        <div class="card-body">
+                            <h5>Lavender</h5>
+                            <p>Fragrant lavender sections with soothing purple hues and aromatic charm.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://images.stockcake.com/public/a/7/f/a7f6ad8d-0a91-4a50-9665-fbcda815f974_large/sunset-marigold-glow-stockcake.jpg" alt="Marigolds">
+                        <div class="card-body">
+                            <h5>Marigolds</h5>
+                            <p>Golden marigolds creating a warm and festive floral display.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://5.imimg.com/data5/XH/YR/MY-5816306/jasmine-flower-500x500.jpg" alt="Jasmine">
+                        <div class="card-body">
+                            <h5>Jasmine</h5>
+                            <p>Delicate jasmine flowers, known for their sweet fragrance and elegance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card flower-card">
+                        <img src="https://images.stockcake.com/public/7/d/9/7d9f9028-f507-4eb3-a225-6246aa85b8e0_large/sunset-lotus-bloom-stockcake.jpg" alt="Lotus">
+                        <div class="card-body">
+                            <h5>Lotus</h5>
+                            <p>Lotus flowers in serene water displays, symbolizing purity and beauty.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="contact" class="lalbagh-footer p-4 text-center">
+            <p>🌼 Lalbagh Flower Show • Bengaluru</p>
+            <p>Contact: SnehaRao@email.com</p>
+            <small>© 2026 Lalbagh Botanical Garden</small>
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

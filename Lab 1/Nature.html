@@ -1,0 +1,173 @@
+1.	<!doctype html>
+2.	<html lang="en">
+3.	
+4.	<head>
+5.	    <meta charset="utf-8" />
+6.	    <meta name="viewport" content="width=device-width, initial-scale=1" />
+7.	    <title>Lalbagh Flower Show</title>
+8.	
+9.	    <!-- Bootstrap 5 -->
+10.	    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+11.	    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+12.	
+13.	    <style>
+14.	        :root {
+15.	            --lalbagh-green: #2e7d32;
+16.	            --lalbagh-leaf: #66bb6a;
+17.	            --lalbagh-flower: #f06292;
+18.	            --lalbagh-dark: #1b5e20;
+19.	        }
+20.	
+21.	        html {
+22.	            scroll-behavior: smooth;
+23.	        }
+24.	
+25.	        body {
+26.	            background: #f4fff6;
+27.	        }
+28.	
+29.	        /* Background glows */
+30.	        .lalbagh-glow {
+31.	            position: absolute;
+32.	            filter: blur(70px);
+33.	            opacity: .25;
+34.	            border-radius: 999px;
+35.	        }
+36.	
+37.	        .lalbagh-glow-1 {
+38.	            width: 420px;
+39.	            height: 420px;
+40.	            left: -140px;
+41.	            top: 140px;
+42.	            background: var(--lalbagh-leaf);
+43.	            animation: float1 10s ease-in-out infinite;
+44.	        }
+45.	
+46.	        .lalbagh-glow-2 {
+47.	            width: 520px;
+48.	            height: 520px;
+49.	            right: -180px;
+50.	            bottom: -40px;
+51.	            background: var(--lalbagh-flower);
+52.	            animation: float2 12s ease-in-out infinite;
+53.	        }
+54.	
+55.	        @keyframes float1 {
+56.	            50% {
+57.	                transform: translate(60px, -30px);
+58.	            }
+59.	        }
+60.	
+61.	        @keyframes float2 {
+62.	            50% {
+63.	                transform: translate(-70px, 40px);
+64.	            }
+65.	        }
+66.	
+67.	        /* Navbar */
+68.	        .lalbagh-navbar {
+69.	            background: linear-gradient(90deg, var(--lalbagh-green), var(--lalbagh-dark));
+70.	        }
+71.	
+72.	        .lalbagh-navbar .nav-link {
+73.	            color: #fff !important;
+74.	            font-weight: 600;
+75.	            border-radius: 999px;
+76.	        }
+77.	
+78.	        .lalbagh-navbar .nav-link.active {
+79.	            background: var(--lalbagh-flower);
+80.	            color: #fff !important;
+81.	        }
+82.	
+83.	        /* Hero */
+84.	        .hero {
+85.	            background: linear-gradient(135deg, rgba(46, 125, 50, .95), rgba(27, 94, 32, .85));
+86.	            color: #fff;
+87.	            border-radius: 1.25rem;
+88.	            box-shadow: 0 18px 55px rgba(0, 0, 0, .18);
+89.	        }
+90.	
+91.	        /* Carousel */
+92.	        .carousel-inner img {
+93.	            height: 360px;
+94.	            object-fit: cover;
+95.	        }
+96.	
+97.	        /* Cards */
+98.	        .flower-card {
+99.	            border-radius: 1.25rem;
+100.	            overflow: hidden;
+101.	            transition: .3s;
+102.	        }
+103.	
+104.	        .flower-card:hover {
+105.	            transform: translateY(-6px);
+106.	            box-shadow: 0 16px 40px rgba(0, 0, 0, .18);
+107.	        }
+108.	
+109.	        .flower-card img {
+110.	            height: 220px;
+111.	            object-fit: cover;
+112.	        }
+113.	
+114.	        /* Footer */
+115.	        .lalbagh-footer {
+116.	            background: linear-gradient(135deg, var(--lalbagh-dark), var(--lalbagh-green));
+117.	            color: #fff;
+118.	            border-radius: 1.25rem;
+119.	        }
+120.	    </style>
+121.	</head>
+122.	
+123.	<body>
+124.	
+125.	<!-- NAVBAR -->
+126.	<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+127.	  <div class="container">
+128.	    <a class="navbar-brand" href="#">🌸 Lalbagh</a>
+129.	  </div>
+130.	</nav>
+131.	
+132.	<div class="container mt-4">
+133.	
+134.	<!-- HERO -->
+135.	<div class="bg-success text-white p-4 rounded text-center mb-4">
+136.	  <h3>Lalbagh Flower Show</h3>
+137.	  <p>Beautiful flower exhibition held in Bengaluru with colorful floral displays.</p>
+138.	</div>
+139.	
+140.	<!-- FLOWER CARDS -->
+141.	<div class="row">
+142.	
+143.	<div class="col-md-6 mb-3">
+144.	  <div class="card">
+145.	    <img src="https://img.freepik.com/free-photo/close-up-view-valentine-s-day-concept-with-roses_23-2148752598.jpg" height="200">
+146.	    <div class="card-body text-center">
+147.	      <h6>Roses</h6>
+148.	    </div>
+149.	  </div>
+150.	</div>
+151.	
+152.	<div class="col-md-6 mb-3">
+153.	  <div class="card">
+154.	    <img src="https://images.stockcake.com/public/e/e/0/ee0c66b8-2fbd-4184-93e7-38bae395dc4e_large/sunset-tulip-field-stockcake.jpg" height="200">
+155.	    <div class="card-body text-center">
+156.	      <h6>Tulips</h6>
+157.	    </div>
+158.	  </div>
+159.	</div>
+160.	
+161.	</div>
+162.	
+163.	<!-- FOOTER -->
+164.	<footer class="bg-success text-white text-center p-3 mt-4">
+165.	  <p>© 2026 Lalbagh Flower Show</p>
+166.	</footer>
+167.	
+168.	</div>
+169.	
+170.	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+171.	
+172.	</body>
+173.	</html>
